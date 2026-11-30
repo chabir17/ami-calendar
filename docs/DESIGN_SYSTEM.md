@@ -112,19 +112,19 @@ Le girih de l'année est blanc, à 45 % d'intensité maximale, fondu du haut (di
 
 ### 3.1 Échelle de tailles
 
-| Jeton                    | px      | Usage                                              |
-| ------------------------ | ------- | -------------------------------------------------- |
-| `--fs-2xs`               | 9       | Libellés dans les cases du calendrier              |
-| `--fs-verse`             | 11      | Verset de la couverture                            |
-| `--fs-xs`                | 10      | Notes, en-têtes du tableau                         |
-| `--fs-sm`                | 12      | Traductions, jour hégirien des cases               |
-| `--fs-md`                | 14      | Courant : jours de la semaine, sous-titres de mois |
-| `--fs-figure`            | 15      | Horaires de prière, chiffres du tableau            |
-| `--fs-contact`           | 11      | Infos essentielles du header                       |
-| `--fs-brand`             | 24      | Nom tamoul de l'association (header)               |
-| `--fs-xl` / `--fs-month` | 22 / 24 | Mois hégirien en arabe / mois grégorien            |
-| `--fs-display`           | 42      | Numéros des jours du calendrier                    |
-| `--fs-cover-year`        | 120     | Année grégorienne de la couverture                 |
+| Jeton                    | px      | Usage                                                  |
+| ------------------------ | ------- | ------------------------------------------------------ |
+| `--fs-2xs`               | 9       | Libellés dans les cases du calendrier                  |
+| `--fs-verse`             | 11      | Verset de la couverture                                |
+| `--fs-xs`                | 10      | Notes, en-têtes du tableau                             |
+| `--fs-sm`                | 12      | Traductions                                            |
+| `--fs-md`                | 14      | Courant : jours de la semaine, jour hégirien des cases |
+| `--fs-figure`            | 14      | Horaires de prière, chiffres du tableau                |
+| `--fs-contact`           | 12      | Infos essentielles du header                           |
+| `--fs-brand`             | 24      | Nom tamoul de l'association (header)                   |
+| `--fs-xl` / `--fs-month` | 22 / 24 | Mois hégirien en arabe / mois grégorien                |
+| `--fs-display`           | 42      | Numéros des jours du calendrier                        |
+| `--fs-cover-year`        | 120     | Année grégorienne de la couverture                     |
 
 À la couverture, l'année hégirienne (42 px) a la même hauteur de chiffres que l'année grégorienne (120 px).
 
@@ -176,7 +176,7 @@ Fond `--col-blue` (plein), texte blanc, hauteur `--band-h`. Mois grégorien (gau
 
 | État                          | Rendu                                                                                                                                                                 |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Jour ordinaire                | Numéro en `--col-text-light` 600, 42 px ; jour hégirien vert en haut à droite, 12 px                                                                                  |
+| Jour ordinaire                | Numéro en `--col-text-light` 600, 42 px ; jour hégirien vert en haut à droite, 14 px                                                                                  |
 | Vendredi / dimanche           | Numéro en `--col-green` / `--col-saffron` (gris teintés)                                                                                                              |
 | Jour férié                    | Numéro et libellé terracotta                                                                                                                                          |
 | Aïd                           | Badge vert pastel `--bg-green-light` ; numéro, jour hégirien et libellé verts ; prioritaire sur le férié (libellé de l'Aïd en haut)                                   |

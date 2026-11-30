@@ -292,7 +292,7 @@
 
 /* Numéro du jour (Hégirien) : petit chiffre vert, en haut à droite */
 .vis-hij {
-    font-size: var(--fs-label);
+    font-size: var(--fs-md);
     color: var(--col-green);
     position: absolute;
     top: var(--sp-1);
@@ -301,15 +301,15 @@
 
 /* Premier jour du mois hégirien : chiffre blanc dans un disque vert plein, comme le « 01 » du tableau des horaires */
 .day-cell-visual.has-new-moon {
-    --moon-name-right: 1.2rem; /* le nom du mois s'arrête avant le disque */
+    --moon-name-right: 1.45rem; /* le nom du mois s'arrête avant le disque */
 }
 
 .day-cell-visual.has-new-moon .vis-hij {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-width: 1rem;
-    height: 1rem;
+    min-width: 1.25rem;
+    height: 1.25rem;
     padding: 0 0.1875rem;
     border-radius: 999px;
     background: var(--col-green);
