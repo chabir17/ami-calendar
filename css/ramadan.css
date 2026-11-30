@@ -218,11 +218,11 @@ body {
 .year-corner.top-right::before {
     content: '';
     width: 1cm; /* courts : années resserrées, croissant et lanternes de l'image dans les coins */
-    height: 11px;
+    height: 0.6875rem;
     background-repeat: no-repeat;
     background-size:
-        11px 11px,
-        calc(100% - 15px) 1px;
+        0.6875rem 0.6875rem,
+        calc(100% - 0.9375rem) 1px;
 }
 
 .year-corner.top-left::after {
@@ -265,7 +265,7 @@ body {
 
 /* En-tête */
 .ramadan-table thead th {
-    padding: var(--sp-2) 1px;
+    padding: var(--sp-2) 0.0625rem;
     background-color: var(--surface);
     border-right: 1px solid var(--border-blue);
     border-bottom: 2px solid var(--col-blue);
@@ -283,7 +283,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2px;
+    gap: 0.125rem;
     font-size: var(--fs-sm);
 }
 
@@ -309,7 +309,7 @@ body {
    Hauteur identique pour toutes les lignes (jours, événements, 27e nuit), calculée en JS
    pour remplir la hauteur disponible (--row-h). */
 .ramadan-table tbody td {
-    height: var(--row-h, 22px);
+    height: var(--row-h, 1.375rem);
     overflow: hidden;
 }
 
@@ -399,7 +399,7 @@ body {
 
 .event-fr {
     text-transform: uppercase;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.0357em;
     font-size: var(--fs-md);
     color: var(--col-blue);
 }
@@ -438,13 +438,14 @@ body {
 /* 27e nuit : texte compact, même hauteur que les lignes de jours */
 .ramadan-table tr.row-separator td {
     line-height: 1; /* police tamoule et exposant : ne rehaussent pas la ligne */
-    letter-spacing: 1px;
+    letter-spacing: 0.0714em;
     text-transform: uppercase;
     color: var(--col-blue);
 }
 
 .ramadan-table tr.laylat-al-qadr-sep .event-fr {
     font-size: var(--fs-sm);
+    letter-spacing: 0.0417em; /* 0,5 px à cette taille */
 }
 
 .ramadan-table tr.laylat-al-qadr-sep sup {

@@ -77,10 +77,10 @@
     --page-pad: 5mm; /* marge minimale : juste au-dela de la zone non imprimable du copieur (3-5 mm) */
     --block-gap: 3mm; /* espacement unique entre header, calendrier et tableau */
     --header-h: 30mm; /* hauteur du header de l'identité : priorité aux horaires */
-    --band-h: 70px; /* hauteur commune des bandeaux foncés (mois | en-tête des horaires) : bas alignés */
+    --band-h: 4.375rem; /* hauteur commune des bandeaux foncés (mois | en-tête des horaires) : bas alignés */
     --binding-zone: 10mm; /* haut : trous de spirale metallique (<= 6.5 mm) + degagement, dans le bandeau */
 
-    /* --- ÉCHELLE TYPOGRAPHIQUE : 4 tailles de texte + 2 tailles de chiffres --- */
+    /* --- ÉCHELLE TYPOGRAPHIQUE (toujours en px) --- */
     --fs-2xs: 9px; /* libellés dans les cases du calendrier (noms complets sur une ligne, minuscules) */
     --fs-verse: 11px; /* verset de la couverture */
     --fs-xs: 10px; /* notes : en-têtes de tableau, libellés des cases, coordonnées compactes */
@@ -92,6 +92,12 @@
     --fs-hijri-ar: 18px; /* mois hégiriens en arabe (titre du mois) */
     --fs-month: 24px; /* noms des mois du bandeau (titres de la page) */
     --fs-cover-year: 120px; /* année grégorienne de la couverture, au-dessus des mois */
+    --fs-month-sub: 20px; /* mois grégorien en tamoul, sous le titre */
+    --fs-moon-long: 8.25px; /* nom de mois hégirien long, dans les cases */
+    --fs-moon-longer: 7.5px; /* nom de mois hégirien très long, dans les cases */
+    --fs-verse-mark: 22px; /* parenthèses ornées du verset */
+    --fs-verse-ayah: 18.7px; /* symbole de fin de verset */
+    --fs-verse-sura: 16.5px; /* nom de la sourate */
     --fs-contact: 12px; /* infos essentielles sous les noms (header du calendrier annuel) */
     --fs-cover-hijri: 42px; /* années hégiriennes de la couverture, de chaque côté de l'année grégorienne */
     --fs-name: 18px; /* nom français de l'association (header du calendrier annuel) */

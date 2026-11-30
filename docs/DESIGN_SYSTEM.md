@@ -148,6 +148,16 @@ Le girih de l'année est blanc, à 45 % d'intensité maximale, fondu du haut (di
 - **Page A4 paysage**, dimensions fixes en mm : `--page-pad` 5 mm (marge au-delà de la zone non imprimable du copieur), `--binding-zone` 10 mm (reliure à spirale sur le bord haut), `--block-gap` 3 mm (espace entre header, calendrier et tableau), `--header-h` 30 mm, `--band-h` 64 px (hauteur commune du bandeau du mois et de l'en-tête du tableau).
 - **Une seule grille de 35 cases** pour le calendrier (5 semaines) : un mois sur 6 semaines voit ses derniers jours revenir dans les cases vides du haut.
 
+### 4.1 Unités CSS
+
+| Usage                                                                                                   | Unité                                 |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| Tailles de texte (`font-size`)                                                                          | `px`, toujours via un jeton `--fs-*`  |
+| Espacements, rayons, dimensions des composants (pastilles, icônes, rangées)                             | `rem` (jetons `--sp-*`, `--radius-*`) |
+| Mise en page d'impression (page, marges, reliure, blocs de la couverture et du Ramadan)                 | `mm` ou `cm`                          |
+| Approche des lettres (`letter-spacing`)                                                                 | `em` (suit la taille du texte)        |
+| Traits : bordures, filets, ombres, rayon « pilule » (999px), cordes SVG du header (hauteur = `viewBox`) | `px`                                  |
+
 ## 5. Icônes
 
 Pictogrammes SVG monochromes (`assets/icons`, symbole `#icon`), colorés par `currentColor`. À l'impression, ils sont posés dans une **pastille ronde bleu très pâle** (`--bg-blue-head`) quand ils précèdent une coordonnée ou un titre de section.

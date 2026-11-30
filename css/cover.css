@@ -511,7 +511,7 @@
     justify-content: space-between;
     align-items: flex-end;
     gap: var(--sp-1);
-    padding: 3px 0;
+    padding: 0.1875rem 0;
     white-space: nowrap;
 }
 
@@ -575,9 +575,9 @@
     isolation: isolate; /* fond des vacances (z-index -1) derrière les chiffres, sans passer sous la page */
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-    grid-template-rows: 22px; /* rangée des initiales un peu plus haute, lettres en haut : léger écart avant la première semaine */
-    grid-auto-rows: 20px; /* sans interligne : fonds des vacances continus */
-    padding: 1px 0 3px;
+    grid-template-rows: 1.375rem; /* rangée des initiales un peu plus haute, lettres en haut : léger écart avant la première semaine */
+    grid-auto-rows: 1.25rem; /* sans interligne : fonds des vacances continus */
+    padding: 0.0625rem 0 0.1875rem;
     font-size: var(--fs-sm);
     text-align: center;
     color: var(--col-text-light);
@@ -639,8 +639,8 @@
     content: '';
     position: absolute;
     z-index: -1;
-    width: 19px; /* tient dans la hauteur d'une ligne */
-    height: 19px;
+    width: 1.1875rem; /* tient dans la hauteur d'une ligne */
+    height: 1.1875rem;
     border-radius: 50%;
     background: var(--bg-ocre-light);
 }
@@ -656,8 +656,8 @@
 .mini-grid .dst-ring {
     position: absolute;
     z-index: -1;
-    width: 24px; /* anneau fin (≈ 1 px) de 21 px de diamètre : ne touche pas les chiffres */
-    height: 24px;
+    width: 1.5rem; /* anneau fin (≈ 1 px) de 21 px de diamètre : ne touche pas les chiffres */
+    height: 1.5rem;
     color: var(--col-ocre);
 }
 
@@ -705,12 +705,12 @@
    ponctuation des citations coraniques, pas de texte arabe */
 .cover-verse-mark,
 .cover-verse-ayah {
-    font-size: 2em; /* 20 px : à la hauteur des deux lignes, sans dépasser de l'encart */
+    font-size: var(--fs-verse-mark); /* à la hauteur des deux lignes, sans dépasser de l'encart */
     color: var(--col-green); /* vert unique de la couverture (texte et ornements verts) */
 }
 
 .cover-verse-ayah {
-    font-size: 1.7em;
+    font-size: var(--fs-verse-ayah);
     line-height: 1;
 }
 
@@ -718,7 +718,7 @@
 .cover-verse-sura {
     grid-column: 1;
     justify-self: start;
-    font-size: 1.5em; /* 16,5 px : Amiri, comme les ornements du verset */
+    font-size: var(--fs-verse-sura); /* Amiri, comme les ornements du verset */
     line-height: 1;
     color: var(--col-green);
 }

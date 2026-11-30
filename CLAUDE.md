@@ -16,7 +16,8 @@ Calendrier imprimable trilingue (FR / AR / TA) de l'association AMI (La Courneuv
 ## Unités CSS
 
 - Tailles de texte (`font-size`) : en `px`, via les jetons `--fs-*`.
-- Espacements, marges, rayons : en `rem` (jetons `--sp-*`, `--grid-gap`, `--radius-*`), ou en `mm`/`cm` pour la mise en page d'impression (page, marges, reliure), selon le contexte.
+- Espacements, marges, rayons, dimensions des composants : en `rem` (jetons `--sp-*`, `--radius-*`), ou en `mm`/`cm` pour la mise en page d'impression (page, marges, reliure), selon le contexte.
+- Approche des lettres en `em` ; bordures, filets, ombres et géométrie SVG en `px` (tableau : `docs/DESIGN_SYSTEM.md` §4.1).
 
 ## Règles de contenu (décidées par l'utilisateur)
 

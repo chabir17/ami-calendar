@@ -131,8 +131,8 @@
 /* Petit losange doré entre deux coordonnées */
 .info-item + .info-item::before {
     content: '';
-    width: 4px;
-    height: 4px;
+    width: 0.25rem;
+    height: 0.25rem;
     margin-right: 0.625rem;
     background: var(--col-gold);
     transform: rotate(45deg);

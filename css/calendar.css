@@ -143,9 +143,9 @@
     font-weight: 600; /* mois grégorien en tamoul : semi-bold */
 }
 
-/* Mois grégorien en tamoul, sous le titre : 20 px */
+/* Mois grégorien en tamoul, sous le titre */
 .titles-gregorian .title-sub {
-    font-size: 20px;
+    font-size: var(--fs-month-sub);
     line-height: 1.3;
 }
 
@@ -301,15 +301,15 @@
 
 /* Premier jour du mois hégirien : chiffre blanc dans un disque vert plein, comme le « 01 » du tableau des horaires */
 .day-cell-visual.has-new-moon {
-    --moon-name-right: 1.45rem; /* le nom du mois s'arrête avant le disque */
+    --moon-name-right: 1.3rem; /* le nom du mois s'arrête avant le disque */
 }
 
 .day-cell-visual.has-new-moon .vis-hij {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-width: 1.25rem;
-    height: 1.25rem;
+    min-width: 1.125rem;
+    height: 1.125rem;
     padding: 0 0.1875rem;
     border-radius: 999px;
     background: var(--col-green);
@@ -381,13 +381,13 @@
 
 /* Noms longs (Dhū l-Qaʿdah, Dhū l-Ḥijjah) : un cran plus petit pour tenir entre le croissant et le disque */
 .new-moon-name.is-long {
-    font-size: calc(var(--fs-2xs) - 0.75px);
+    font-size: var(--fs-moon-long);
     letter-spacing: -0.03em;
 }
 
 /* Noms très longs (Jumādal-Ākhira, Rabīʿul-Awwal) : encore un cran plus petit */
 .new-moon-name.is-longer {
-    font-size: calc(var(--fs-2xs) - 1.5px);
+    font-size: var(--fs-moon-longer);
     letter-spacing: -0.04em;
 }
 
@@ -423,7 +423,7 @@
 
 /* Plusieurs événements : le numéro remonte pour ne pas toucher les badges */
 .day-cell-visual.multi-events .vis-greg {
-    transform: translateY(-11px);
+    transform: translateY(-0.6875rem);
 }
 
 /* Aïd + jour férié le même jour : badge de l'Aïd en haut, jour férié en bas */
