@@ -78,8 +78,13 @@ export async function loadPrayerTimes() {
 
             table.set(key, times);
         }
-        // Années bissextiles : à défaut de ligne dédiée, le 29/02 reprend les horaires du 28/02
-        if (!table.has('02-29') && table.has('02-28')) table.set('02-29', table.get('02-28'));
+        // Années bissextiles : à défaut de ligne dédiée, le 29/02 est lissé à mi-chemin entre le 28/02 et le 01/03
+        const feb28 = table.get('02-28');
+        if (feb28 && !table.has('02-29')) {
+            const mar1 = table.get('03-01') ?? feb28;
+            const halfway = feb28.map((t, i) => shiftTime(t, Math.round((toMinutes(mar1[i]) - toMinutes(t)) / 2)));
+            table.set('02-29', halfway);
+        }
         prayerTimesTable = table;
     } catch (e) {
         console.warn('⚠️ Horaires CSV indisponibles, calcul Adhan utilisé :', e);

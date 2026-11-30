@@ -192,7 +192,7 @@ Première page du PDF, avec une mise en page propre (ni header, ni grille des mo
     1;1;07:05;08:44;12:59;14:48;17:08;18:35
     ```
 
-    - Fichier **indépendant de l'année** (clé `MM-JJ`). Sans ligne `2;29`, le 29 février reprend le 28.
+    - Fichier **indépendant de l'année** (clé `MM-JJ`). Sans ligne `2;29`, le 29 février est lissé : chaque horaire est à mi-chemin entre le 28 février et le 1er mars (arrondi à la minute).
     - Les heures peuvent être en heure d'hiver seule, ou inclure l'heure d'été d'une année quelconque : un saut d'environ une heure du Dhuhr est détecté et neutralisé au chargement.
     - À l'affichage, `+1 h` est réappliqué selon l'année affichée (`DATE_UTILS.isSummerTime` : du dernier dimanche de mars inclus au dernier dimanche d'octobre exclu).
 
